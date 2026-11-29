@@ -190,3 +190,12 @@ table.tbl th { color: var(--muted); font-size: 12px; text-transform: uppercase; 
   .tier { gap: 2px; }
   .grid { grid-template-columns: 1fr; }
 }
+
+/* class feat tile: the base feat, separate from the augment slot below it */
+.classfeat { display: flex; align-items: center; gap: 12px; }
+.classfeat .sn { font-weight: 800; font-size: 16px; } .classfeat .sub { color: var(--muted); font-size: 12.5px; }
+.tile.cfh { --s: 64px; width: calc(var(--s) * .866); height: var(--s); }
+.tile.cfh .shape, .tile.cfh .shape::before { clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.tile.cfh .shape { background: #c78bff; }
+.tile.cfh .nm { color: #e3c8ff; font-size: 16px; }
+.lcard.cf { border-color: #c78bff; }

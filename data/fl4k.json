@@ -1266,7 +1266,7 @@
        "layout": "Center",
        "display": "Passive",
        "max": 1,
-       "type": "augment",
+       "type": "skill",
        "name": "Mutated Defenses",
        "desc": "When FL4K’s [actionskill]pet[/actionskill] is at low health, it gains [skillbold]Damage Reduction[/skillbold] and [skillbold]regenerates health[/skillbold]. This skill has a long cooldown.",
        "stats": [
@@ -1274,7 +1274,6 @@
         "[skillbold]Health Regeneration:[/skillbold] +40% of Max Pet Health",
         "[skillbold]Mutated Defenses Cooldown:[/skillbold] 15"
        ],
-       "group": "action",
        "icon": "skillIconBeastmaster_MutatedDefenses.png"
       },
       {
@@ -2142,5 +2141,17 @@
    ],
    "icon": "skillIconBeastmaster_FadeAway.png"
   }
- ]
+ ],
+ "classFeat": {
+  "name": "Pack Instinct",
+  "letters": "PI",
+  "desc": "FL4K and their pet hunt as one. An enemy damaged by both of them within a few seconds becomes Hunted, and both deal increased damage to it.",
+  "stats": [
+   "Trigger: FL4K and their pet damage the same enemy within 3 seconds",
+   "Hunted: FL4K and their pet deal +10% damage to it",
+   "Duration: 5 seconds, refreshed while both keep hitting it",
+   "Stacks with Prey"
+  ],
+  "glossary": "Hunted is the mark Pack Instinct puts on an enemy. The feat augments below change how it works."
+ }
 }

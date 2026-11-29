@@ -123,7 +123,7 @@
     var n = o.node;
     if (n.type === 'action') return 'Action skill';
     if (n.type === 'skill') return /Kill Skill/i.test(n.desc) ? 'Kill skill' : 'Passive skill';
-    if (n.group === 'feat') return 'Class feat augment';
+    if (n.group === 'feat') return 'Pack Instinct augment';
     if (n.group === 'pet') return 'Pet augment';
     if (n.display === 'Passive') return 'Augment (passive)';
     return 'Action skill augment';
@@ -138,6 +138,7 @@
     if (locked(o)) s += '<div class="lockmsg">' + esc(lockText(o)) + '</div>';
     return s + '</div>';
   }
+  function cfCard() { var c = FL.classFeat; return genericCard(c.name, 'Class feat', '', c.desc, c.stats); }
   function genericCard(title, type, flavor, desc, stats, extra) {
     var s = '<div class="card"><h4>' + esc(title) + '</h4><div class="type">' + esc(type) + '</div>';
     if (flavor) s += '<p class="flav">' + markup(flavor) + '</p>';
@@ -283,7 +284,9 @@
       s += '<div class="lcard"><h3>Action skill: ' + esc(t.action) + '</h3><div class="slotrow">' + slotHTML('Slot 1', a[0], 'act') + slotHTML('Slot 2', a[1], 'act') + '</div></div>';
     });
     s += '<div class="lcard"><h3>Pets</h3><div class="slotrow">' + slotHTML('Pet 1', S.eq.pet[0], 'pet') + (petSlots() > 1 ? slotHTML('Pet 2', S.eq.pet[1], 'pet') : '') + '</div></div>';
-    s += '<div class="lcard"><h3>Class feat</h3><div class="slotrow">' + slotHTML('Feat', S.eq.feat, 'feat') + '</div></div></div>';
+    var cf = FL.classFeat;
+    s += '<div class="lcard cf"><h3>Class feat</h3><div class="classfeat"><button type="button" class="tile cfh" data-cf="1" aria-label="' + esc(cf.name) + ', class feat"><span class="shape"></span><span class="nm">' + esc(cf.letters) + '</span></button><div><div class="sn">' + esc(cf.name) + '</div><div class="sub">Class feat</div></div></div>' +
+      '<h3 style="margin-top:14px">Feat augment</h3><div class="slotrow">' + slotHTML('Feat augment', S.eq.feat, 'feat') + '</div><p class="hint" style="text-align:left;margin:10px 0 0">' + esc(cf.glossary) + '</p></div></div>';
     return s;
   }
   function paintTrees() {
@@ -305,6 +308,7 @@
   }
   function afterChange(k) { if (route.name === 'class' && $('#trees')) { paintTrees(); updateUrl(); } }
   main.addEventListener('click', function (e) {
+    var cft = e.target.closest('[data-cf]'); if (cft) { var cr = cft.getBoundingClientRect(); if (touchMode) openSheet(cfCard()); else showTip(cfCard(), cr.right, cr.top); return; }
     var st = e.target.closest('[data-step]');
     if (st) { var k = st.getAttribute('data-key'); if (st.getAttribute('data-step') === '1') addPoint(k); else removePoint(k); afterChange(k); return; }
     var rs = e.target.closest('[data-reset]'); if (rs) { resetState(rs.getAttribute('data-reset')); afterChange(); return; }
@@ -326,10 +330,10 @@
     var t = e.target.closest && e.target.closest('.tile[data-key]');
     if (t && (e.key === 'Backspace' || e.key === 'Delete' || e.key === '-')) { e.preventDefault(); var k = t.getAttribute('data-key'); if (!removePoint(k) && isEquipped(k)) unequip(k); afterChange(k); }
   });
-  main.addEventListener('mouseover', function (e) { if (touchMode) return; var t = e.target.closest('.tile[data-key]'); if (t) { var r = t.getBoundingClientRect(); showTip(cardHTML(NODES[t.getAttribute('data-key')]), r.right, r.top); } });
-  main.addEventListener('mouseout', function (e) { var t = e.target.closest('.tile[data-key]'); if (t && !t.contains(e.relatedTarget)) hideTip(); });
-  main.addEventListener('focusin', function (e) { var t = e.target.closest && e.target.closest('.tile[data-key]'); if (t && !touchMode) { var r = t.getBoundingClientRect(); showTip(cardHTML(NODES[t.getAttribute('data-key')]), r.right, r.top); } });
-  main.addEventListener('focusout', function (e) { var t = e.target.closest && e.target.closest('.tile[data-key]'); if (t) hideTip(); });
+  main.addEventListener('mouseover', function (e) { if (touchMode) return; var cf1 = e.target.closest('[data-cf]'); if (cf1) { var cr1 = cf1.getBoundingClientRect(); showTip(cfCard(), cr1.right, cr1.top); return; } var t = e.target.closest('.tile[data-key]'); if (t) { var r = t.getBoundingClientRect(); showTip(cardHTML(NODES[t.getAttribute('data-key')]), r.right, r.top); } });
+  main.addEventListener('mouseout', function (e) { if (e.target.closest('[data-cf]')) hideTip(); var t = e.target.closest('.tile[data-key]'); if (t && !t.contains(e.relatedTarget)) hideTip(); });
+  main.addEventListener('focusin', function (e) { var cf2 = e.target.closest && e.target.closest('[data-cf]'); if (cf2 && !touchMode) { var cr2 = cf2.getBoundingClientRect(); showTip(cfCard(), cr2.right, cr2.top); return; } var t = e.target.closest && e.target.closest('.tile[data-key]'); if (t && !touchMode) { var r = t.getBoundingClientRect(); showTip(cardHTML(NODES[t.getAttribute('data-key')]), r.right, r.top); } });
+  main.addEventListener('focusout', function (e) { if (e.target.closest && e.target.closest('[data-cf]')) hideTip(); var t = e.target.closest && e.target.closest('.tile[data-key]'); if (t) hideTip(); });
   window.addEventListener('scroll', function () { if (!tipEl.hidden && !touchMode) hideTip(); }, { passive: true });
 
   function renderPlaceholder(c) {
@@ -392,6 +396,7 @@
   function buildIndex() {
     INDEX = [];
     Object.keys(NODES).forEach(function (k) { var o = NODES[k], n = o.node; if (n.type === 'unknown') return; INDEX.push({ label: n.name, sub: typeLine(o) + ' / ' + o.tree.name, href: '#/class/fl4k?hl=' + k, text: (n.name + ' ' + plain(n.desc)).toLowerCase() }); });
+    INDEX.push({ label: FL.classFeat.name, sub: 'Class feat / FL4K', href: '#/class/fl4k', text: (FL.classFeat.name + ' ' + FL.classFeat.desc + ' ' + FL.classFeat.glossary).toLowerCase() });
     D.coms.forEach(function (c) { INDEX.push({ label: c.name, sub: 'Class mod', href: '#/class-mods?hl=' + c.id, text: (c.name + ' ' + plain(c.desc)).toLowerCase() }); });
     Object.keys(D.gear).forEach(function (cat) { D.gear[cat].forEach(function (g) { INDEX.push({ label: g.name, sub: CAT_ONE[cat], href: '#/' + cat + '?hl=' + g.id, text: (g.name + ' ' + plain(g.desc) + ' ' + plain(g.flavor)).toLowerCase() }); }); });
     D.repkits.kinds.forEach(function (k) { INDEX.push({ label: k.name, sub: 'Rep kit (' + k.maker + ')', href: '#/repkits', text: (k.name + ' ' + k.effect).toLowerCase() }); });
