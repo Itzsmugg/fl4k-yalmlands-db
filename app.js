@@ -380,7 +380,7 @@
     var st = [{ id: 'all', label: 'All', test: function () { return true; } }, { id: 'unique', label: 'New FL4K uniques', test: function (x) { return x.group === 'unique'; } }, { id: 'other', label: 'Other class mods', test: function (x) { return x.group === 'other'; } }];
     listPage('FL4K Class Mods', 'Class mods &middot; The Beastmaster', D.coms, function (c) {
       return '<article class="gcard" id="g-' + esc(c.id) + '"><div class="head">' + gi('coms') + '<div><h3>' + esc(c.name) + '</h3><div class="sub"><span class="tag">' + esc(c.rarity) + '</span></div></div></div>' +
-        (c.flavor ? '<div class="card"><p class="flav" style="margin:0">' + markup(c.flavor) + '</p></div>' : '') + '<div>' + markup(c.desc) + '</div>' + statsList(c) + '</article>';
+        (c.flavor ? '<div class="card"><p class="flav" style="margin:0">' + markup(c.flavor) + '</p></div>' : '') + '<div>' + markup(c.desc) + '</div>' + statsList(c) + (c.skills && c.skills.length ? '<div class="meta"><span>Rolls: ' + c.skills.map(esc).join(', ') + '</span></div>' : '') + '</article>';
     }, st, function (x) { return [x.name, x.desc, x.flavor].join(' '); });
   }
   function renderRepkits() {

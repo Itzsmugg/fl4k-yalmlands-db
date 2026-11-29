@@ -318,13 +318,13 @@
        "display": "Passive",
        "max": 3,
        "type": "skill",
-       "id": "TaintedPrey",
-       "name": "Tainted Prey",
-       "desc": "Every [skillbold]Prey[/skillbold] is also [skillbold]Corroded[/skillbold] while it is marked, and takes [skillbold]increased Corrosive damage[/skillbold] from FL4K.",
+       "id": "Cmdl3t",
+       "name": "Cmdl3t",
+       "desc": "FL4K's pet [skillbold]always attacks whatever FL4K is shooting[/skillbold]. Each hit also has a chance to trigger the pet's [skillbold]Attack Command for free[/skillbold]: it doesn't use or reset the Attack Command cooldown.",
        "stats": [
-        "[skillbold]Corrosive Damage vs Prey:[/skillbold] +10% per rank"
+        "[skillbold]Free Attack Command Chance:[/skillbold] +3.3% per rank per hit"
        ],
-       "icon": "skillIconBeastmaster_AcrTaintedPrey.png"
+       "icon": "skillIconBeastmaster_AcrCmdl3t.png"
       },
       {
        "layout": "Right",

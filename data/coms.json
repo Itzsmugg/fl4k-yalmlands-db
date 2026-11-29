@@ -9,6 +9,11 @@
    "Cooldown refunded per Prey kill: 1 second"
   ],
   "rarity": "Legendary",
+  "skills": [
+   "Leave No Trace",
+   "Hunter's Eye",
+   "Second Intention"
+  ],
   "group": "unique"
  },
  {
@@ -22,6 +27,11 @@
    "Pulse interval: 2 seconds"
   ],
   "rarity": "Legendary",
+  "skills": [
+   "Eager to Impress",
+   "Go for the Eyes!",
+   "Frenzy"
+  ],
   "group": "unique"
  },
  {
@@ -33,6 +43,11 @@
    "Pet Damage vs the other's target: +20%"
   ],
   "rarity": "Legendary",
+  "skills": [
+   "Ferocity",
+   "He Bites!",
+   "Two F4ng"
+  ],
   "group": "unique"
  },
  {
@@ -44,6 +59,11 @@
    "Pet Damage during the burst: +30%"
   ],
   "rarity": "Legendary",
+  "skills": [
+   "Hunter's Eye",
+   "Ferocity",
+   "He Bites!"
+  ],
   "group": "unique"
  },
  {
@@ -57,6 +77,11 @@
    "Duration: 6 seconds"
   ],
   "rarity": "Legendary",
+  "skills": [
+   "Eager to Impress",
+   "Frenzy",
+   "Two F4ng"
+  ],
   "group": "unique"
  },
  {
@@ -68,6 +93,27 @@
    "Mark Duration: 8 seconds"
   ],
   "rarity": "Legendary",
+  "skills": [
+   "Leave No Trace",
+   "Second Intention",
+   "Lethal Force"
+  ],
+  "group": "unique"
+ },
+ {
+  "id": "alphasclaim",
+  "name": "Alpha's Claim",
+  "flavor": "The pack feeds the alpha.",
+  "desc": "While a [skill]Den[/skill] stands, FL4K's [skill]pet stays out but stops attacking[/skill], and [skill]30%[/skill] of its [skill]Damage[/skill] bonus passes to FL4K.",
+  "stats": [
+   "Damage bonus passed to FL4K: 30%"
+  ],
+  "rarity": "Legendary",
+  "skills": [
+   "Killing Frenzy",
+   "Territorial",
+   "Lethal Force"
+  ],
   "group": "unique"
  },
  {
@@ -77,6 +123,7 @@
   "desc": "Below 50% health, melee hits stack [skillbold]+12% melee damage[/skillbold] (up to 5, 8s each).",
   "stats": [],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  },
  {
@@ -86,6 +133,7 @@
   "desc": "Whenever a [skillbold]Corrosive[/skillbold] status effect damages an enemy, there is a 25% chance to trigger a corrosive explosion for 25% of the effect's remaining damage.",
   "stats": [],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  },
  {
@@ -95,6 +143,7 @@
   "desc": "[skillbold]Grenade[/skillbold] damage marks the enemy for 5 seconds. Marked enemies take [skillbold]double[/skillbold] status effect damage.",
   "stats": [],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  },
  {
@@ -104,6 +153,7 @@
   "desc": "+30% [skillbold]Cryo damage[/skillbold]. 30% of each direct hit is added as Cryo damage.",
   "stats": [],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  },
  {
@@ -113,6 +163,7 @@
   "desc": "Elemental kills grant [skillbold]+25%[/skillbold] damage of that element for 6s.",
   "stats": [],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  },
  {
@@ -127,6 +178,7 @@
    "[skillbold]Launched orb damage:[/skillbold] 150%"
   ],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  },
  {
@@ -136,6 +188,7 @@
   "desc": "[skillbold]Kill Skill.[/skillbold] +35% chance on kill to recharge your Action Skill's [skillbold]Cooldown[/skillbold] and [skillbold]Duration[/skillbold]. The lower your health, the greater the bonus.",
   "stats": [],
   "rarity": "Legendary",
+  "skills": [],
   "group": "other"
  }
 ]
