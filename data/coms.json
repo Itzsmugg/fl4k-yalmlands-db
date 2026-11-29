@@ -1,0 +1,141 @@
+[
+ {
+  "id": "denlord",
+  "name": "Den Lord",
+  "flavor": "Throw it far. Shoot it near.",
+  "desc": "FL4K gains [skill]Gun Damage[/skill] for each [skill]Prey[/skill] inside the [skill]Den[/skill], and killing Prey refunds [skill]Den Claim[/skill] cooldown.",
+  "stats": [
+   "Gun Damage per Prey in the Den: +5%",
+   "Cooldown refunded per Prey kill: 1 second"
+  ],
+  "rarity": "Legendary",
+  "group": "unique"
+ },
+ {
+  "id": "packmaster",
+  "name": "Packmaster",
+  "flavor": "The pack answers to one voice.",
+  "desc": "The [skill]Den's[/skill] pack bonuses also apply to FL4K at [skill]half strength[/skill]. With 2 or more pack members inside, the Den pulses.",
+  "stats": [
+   "Den bonuses on FL4K: 50%",
+   "Pack members needed: 2",
+   "Pulse interval: 2 seconds"
+  ],
+  "rarity": "Legendary",
+  "group": "unique"
+ },
+ {
+  "id": "littermates",
+  "name": "Littermates",
+  "flavor": "Raised together. Hunting together.",
+  "desc": "With two pets out, each pet deals [skill]increased damage[/skill] to any enemy the other is attacking.",
+  "stats": [
+   "Pet Damage vs the other's target: +20%"
+  ],
+  "rarity": "Legendary",
+  "group": "unique"
+ },
+ {
+  "id": "scentblast",
+  "name": "Sc3nt Blast",
+  "flavor": "Follow the smell.",
+  "desc": "[skill]Gamma Burst's[/skill] arrival blast marks every enemy it hits as [skill]Hunted[/skill], and the pet deals [skill]increased damage[/skill] during the burst.",
+  "stats": [
+   "Pet Damage during the burst: +30%"
+  ],
+  "rarity": "Legendary",
+  "group": "unique"
+ },
+ {
+  "id": "packbond",
+  "name": "P4ck B0nd",
+  "flavor": "Blood is thicker than anything.",
+  "desc": "[skill]Critical Hits[/skill] from FL4K or his pet give both of them a stack of [skill]increased damage[/skill].",
+  "stats": [
+   "Damage per stack: +3%",
+   "Maximum Stacks: 10",
+   "Duration: 6 seconds"
+  ],
+  "rarity": "Legendary",
+  "group": "unique"
+ },
+ {
+  "id": "rollover",
+  "name": "R0ll Over",
+  "flavor": "Roll with it.",
+  "desc": "[skill]Grenade[/skill] hits mark enemies as [skill]Prey[/skill] and [skill]Corroded[/skill], and killing Prey with a grenade refills that grenade.",
+  "stats": [
+   "Mark Duration: 8 seconds"
+  ],
+  "rarity": "Legendary",
+  "group": "unique"
+ },
+ {
+  "id": "marrow-engine",
+  "name": "Marrow Engine",
+  "flavor": "",
+  "desc": "Below 50% health, melee hits stack [skillbold]+12% melee damage[/skillbold] (up to 5, 8s each).",
+  "stats": [],
+  "rarity": "Legendary",
+  "group": "other"
+ },
+ {
+  "id": "pandemecium",
+  "name": "Pandemecium",
+  "flavor": "",
+  "desc": "Whenever a [skillbold]Corrosive[/skillbold] status effect damages an enemy, there is a 25% chance to trigger a corrosive explosion for 25% of the effect's remaining damage.",
+  "stats": [],
+  "rarity": "Legendary",
+  "group": "other"
+ },
+ {
+  "id": "powder-keg",
+  "name": "Powder Keg",
+  "flavor": "",
+  "desc": "[skillbold]Grenade[/skillbold] damage marks the enemy for 5 seconds. Marked enemies take [skillbold]double[/skillbold] status effect damage.",
+  "stats": [],
+  "rarity": "Legendary",
+  "group": "other"
+ },
+ {
+  "id": "corrupted-platemail",
+  "name": "Corrupted Platemail",
+  "flavor": "",
+  "desc": "+30% [skillbold]Cryo damage[/skillbold]. 30% of each direct hit is added as Cryo damage.",
+  "stats": [],
+  "rarity": "Legendary",
+  "group": "other"
+ },
+ {
+  "id": "quietus-protocol",
+  "name": "Quietus Protocol",
+  "flavor": "",
+  "desc": "Elemental kills grant [skillbold]+25%[/skillbold] damage of that element for 6s.",
+  "stats": [],
+  "rarity": "Legendary",
+  "group": "other"
+ },
+ {
+  "id": "bad-karma",
+  "name": "Bad Karma",
+  "flavor": "",
+  "desc": "[skillbold]Melee[/skillbold] hits and kills can spawn elemental orbs that orbit you. Your [skillbold]Action Skill[/skillbold] launches them outward.",
+  "stats": [
+   "[skillbold]Hit chance:[/skillbold] 10%",
+   "[skillbold]Kill chance:[/skillbold] 100%",
+   "[skillbold]Orb damage:[/skillbold] 25% of melee",
+   "[skillbold]Launched orb damage:[/skillbold] 150%"
+  ],
+  "rarity": "Legendary",
+  "group": "other"
+ },
+ {
+  "id": "open-house",
+  "name": "Open House",
+  "flavor": "",
+  "desc": "[skillbold]Kill Skill.[/skillbold] +35% chance on kill to recharge your Action Skill's [skillbold]Cooldown[/skillbold] and [skillbold]Duration[/skillbold]. The lower your health, the greater the bonus.",
+  "stats": [],
+  "rarity": "Legendary",
+  "group": "other"
+ }
+]

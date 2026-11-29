@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yalmlands Database</title>
+<meta name="description" content="Skill trees, class feat augments, class mods and custom gear for the Yalmlands FL4K rework.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2l3 5h-2l3 5h-2.5l3.5 6H13v4h-2v-4H5l3.5-6H6l3-5H7z" fill="currentColor"/></symbol>
+    <symbol id="i-com" viewBox="0 0 24 24"><path d="M7 3h10l4 5v8l-4 5H7l-4-5V8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-gun" viewBox="0 0 24 24"><path d="M2 9h13l2-2h5v4h-3l-1 2h-4v5h-4v-5H6l-1 3H2z" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.500-2-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 6v12" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-nade" viewBox="0 0 24 24"><circle cx="12" cy="14" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 7h4V4h3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-kit" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v8M8 13h8" stroke="currentColor" stroke-width="2.500"/><path d="M9 6V4h6v2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.200M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.500 0l3-3a4 4 0 0 0-5.500-5.500l-1 1M14 10a4 4 0 0 0-5.500 0l-3 3a4 4 0 0 0 5.500 5.500l1-1" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a class="brand" href="#/" aria-label="Yalmlands Database home"><img src="assets/logo.svg" alt="" width="34" height="34"><span>Yalmlands <em>Database</em></span></a>
+  <div class="search" role="search">
+    <svg class="ic"><use href="#i-search"/></svg>
+    <input id="q" type="search" placeholder="Search skills, augments, class mods, gear" autocomplete="off" aria-label="Search" aria-controls="results" aria-expanded="false">
+    <div id="results" class="results" hidden></div>
+  </div>
+  <button id="theme" class="iconbtn" type="button" aria-label="Switch to light theme" title="Light / dark"><svg class="ic"><use href="#i-sun"/></svg></button>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#/class/fl4k" data-nav="class"><svg class="ic"><use href="#i-tree"/></svg><span>Skill trees</span></a>
+  <a href="#/class-mods" data-nav="class-mods"><svg class="ic"><use href="#i-com"/></svg><span>Class mods</span></a>
+  <a href="#/weapons" data-nav="weapons"><svg class="ic"><use href="#i-gun"/></svg><span>Weapons</span></a>
+  <a href="#/shields" data-nav="shields"><svg class="ic"><use href="#i-shield"/></svg><span>Shields</span></a>
+  <a href="#/grenade-mods" data-nav="grenade-mods"><svg class="ic"><use href="#i-nade"/></svg><span>Grenade mods</span></a>
+  <a href="#/repkits" data-nav="repkits"><svg class="ic"><use href="#i-kit"/></svg><span>Rep kits</span></a>
+</nav>
+
+<main id="main" tabindex="-1"></main>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="false" aria-label="Details"><button class="sheet-x" type="button" aria-label="Close details">&times;</button><div class="sheet-body"></div></div>
+
+<footer class="foot">Fan-made database for a personal Borderlands 3 mod. Not affiliated with Gearbox or 2K.</footer>
+
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

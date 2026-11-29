@@ -1,0 +1,86 @@
+{
+ "kinds": [
+  {
+   "id": "med-kit",
+   "name": "Med Kit",
+   "maker": "Hyperion",
+   "effect": "Restores health instantly.",
+   "base": "40% of max health",
+   "cooldown": "30 seconds"
+  },
+  {
+   "id": "shield-cell",
+   "name": "Shield Cell",
+   "maker": "Pangolin",
+   "effect": "Refills shield.",
+   "base": "60% of max shield",
+   "cooldown": "30 seconds"
+  },
+  {
+   "id": "med-patch",
+   "name": "Med Patch",
+   "maker": "Anshin",
+   "effect": "Restores health instantly and clears Fire, Shock, Corrosive, Cryo and Radiation status effects.",
+   "base": "40% of max health",
+   "cooldown": "30 seconds"
+  },
+  {
+   "id": "combat-stim",
+   "name": "Combat Stim",
+   "maker": "Dahl",
+   "effect": "Fire rate and movement speed for 8 seconds.",
+   "base": "+15% fire rate, +10% movement speed",
+   "cooldown": "40 seconds"
+  }
+ ],
+ "rarities": [
+  {
+   "name": "Common",
+   "value": "x1.00",
+   "cooldown": "x1.00",
+   "bonus": 0
+  },
+  {
+   "name": "Uncommon",
+   "value": "x1.15",
+   "cooldown": "x0.95",
+   "bonus": 1
+  },
+  {
+   "name": "Rare",
+   "value": "x1.30",
+   "cooldown": "x0.90",
+   "bonus": 1
+  },
+  {
+   "name": "Very Rare (Epic)",
+   "value": "x1.50",
+   "cooldown": "x0.85",
+   "bonus": 2
+  }
+ ],
+ "bonuses": [
+  {
+   "name": "Overcharge",
+   "text": "+20% gun damage for 6 seconds."
+  },
+  {
+   "name": "Adrenaline",
+   "text": "+20% reload speed for 6 seconds."
+  },
+  {
+   "name": "Leech",
+   "text": "20% life steal for 6 seconds."
+  },
+  {
+   "name": "Bulwark",
+   "text": "-25% damage taken for 5 seconds."
+  },
+  {
+   "name": "Nova",
+   "text": "A Shock nova at your feet."
+  }
+ ],
+ "naming": "The prefix comes from the first bonus part and the noun from the kind: Overcharged Med Kit, Leeching Med Patch, Bulwark Shield Cell, Adrenal Combat Stim. A Common has no prefix.",
+ "use": "Equipped in the rep kit slot and used with the Use Usable key. Never consumed."
+}

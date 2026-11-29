@@ -1,0 +1,51 @@
+[
+ {
+  "id": "amara",
+  "name": "Amara",
+  "title": "The Siren",
+  "game": "Borderlands 3",
+  "built": false
+ },
+ {
+  "id": "fl4k",
+  "name": "FL4K",
+  "title": "The Beastmaster",
+  "game": "Borderlands 3",
+  "built": true
+ },
+ {
+  "id": "moze",
+  "name": "Moze",
+  "title": "The Gunner",
+  "game": "Borderlands 3",
+  "built": false
+ },
+ {
+  "id": "zane",
+  "name": "Zane",
+  "title": "The Operative",
+  "game": "Borderlands 3",
+  "built": false
+ },
+ {
+  "id": "jack",
+  "name": "Handsome Jack",
+  "title": "The Doppelganger (TPS port)",
+  "game": "Yalmlands custom",
+  "built": false
+ },
+ {
+  "id": "gaige",
+  "name": "Gaige",
+  "title": "The Mechromancer (BL2 port)",
+  "game": "Yalmlands custom",
+  "built": false
+ },
+ {
+  "id": "wainwright",
+  "name": "Wainwright Jakobs",
+  "title": "The Cursed One",
+  "game": "Yalmlands custom",
+  "built": false
+ }
+]

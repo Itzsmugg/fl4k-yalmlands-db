@@ -1,0 +1,54 @@
+{
+ "weapons": [
+  {
+   "id": "the-champion",
+   "name": "The Champion",
+   "flavor": "Flawless victory.",
+   "desc": "Killing enemies builds a killstreak. While the streak lasts, this pistol deals bonus damage and splash radius, and every gyro that explodes spawns extra child projectiles that lob out and explode too.",
+   "stats": [
+    "[skillbold]Child Projectiles:[/skillbold] up to 3"
+   ]
+  },
+  {
+   "id": "hand-frag",
+   "name": "Hand Frag",
+   "flavor": "It can hold so much!",
+   "desc": "[skillbold]Reloading[/skillbold] fires a pellet blast; damage scales with the ammo reloaded. [skillbold]Alt-fire[/skillbold] switches to a shotgun mode with its own magazine.",
+   "stats": []
+  },
+  {
+   "id": "riskrunner",
+   "name": "Riskrunner",
+   "flavor": "Charge your soul and let the electrons sing.",
+   "desc": "Taking [skillbold]Shock[/skillbold] damage overcharges this weapon for 5 seconds: increased damage, infinite ammo and chain lightning that arcs to nearby enemies.",
+   "stats": []
+  }
+ ],
+ "shields": [
+  {
+   "id": "second-sunrise",
+   "name": "Second Sunrise",
+   "flavor": "What breaks you, burns them.",
+   "desc": "When your shield breaks, release a [skillbold]nova[/skillbold] of the element that broke it.",
+   "stats": []
+  }
+ ],
+ "grenade-mods": [
+  {
+   "id": "tornado",
+   "name": "Tornado",
+   "flavor": "Everything that isn't nailed down.",
+   "desc": "The grenade spawns an elemental tornado where it lands. The tornado wanders at random, pulls nearby enemies into itself, drags them along and damages them over time. Its element is the grenade's element, never physical, and its damage and size scale with the grenade's damage and radius.",
+   "stats": [
+    "[skillbold]Duration:[/skillbold] 8 seconds"
+   ]
+  },
+  {
+   "id": "axecident",
+   "name": "AxeCident",
+   "flavor": "You dropped this",
+   "desc": "Shatters into a burst of axes on impact, each cascading into further bursts, dealing physical damage in a small radius on each hit.",
+   "stats": []
+  }
+ ]
+}
