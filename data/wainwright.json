@@ -1573,6 +1573,20 @@
   }
  ],
  "featType": "Class feat",
- "featNote": "One class feat at a time, swappable whenever. Each one changes how Bloodline pays out.",
- "topWingLabel": "Augments"
+ "featSlot": "Class feat",
+ "topWingLabel": "Augments",
+ "classFeat": {
+  "name": "Bloodline",
+  "desc": "The closer Wainwright gets to death, the harder he hits back. Each Health tier adds a bonus on top of the ones above it.",
+  "stats": [
+   "100% Health and below: Gun Damage +5%",
+   "75% and below: Reload Speed +10%",
+   "50% and below: Action Skill Damage +15%",
+   "25% and below: Damage Reduction +15%",
+   "10% and below: all Bloodline bonuses +50%"
+  ],
+  "letters": "BL",
+  "label": "Base feat",
+  "glossary": "One class feat at a time, swappable whenever. Each one changes how Bloodline pays out."
+ }
 }

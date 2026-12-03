@@ -295,7 +295,7 @@
     });
     if (C.pets) s += '<div class="lcard"><h3>Pets</h3><div class="slotrow">' + slotHTML('Pet 1', S.eq.pet[0], 'hex') + (petSlots() > 1 ? slotHTML('Pet 2', S.eq.pet[1], 'hex') : '') + '</div></div>';
     var cf = C.classFeat;
-    if (cf) s += '<div class="lcard"><h3>Class feat</h3><div class="slotrow"><div class="slot"><button type="button" class="tile circ on" data-cf="1" aria-label="' + esc(cf.name) + ', class feat"><span class="nm">' + esc(cf.letters) + '</span></button><span>Class feat</span><span class="sn">' + esc(cf.name) + '</span></div>' + slotHTML('Feat augment', S.eq.feat, 'circ') + '</div><p class="hint">' + esc(cf.glossary) + '</p></div>';
+    if (cf) s += '<div class="lcard"><h3>Class feat</h3><div class="slotrow"><div class="slot"><button type="button" class="tile circ on" data-cf="1" aria-label="' + esc(cf.name) + ', ' + esc((cf.label || 'Class feat').toLowerCase()) + '"><span class="nm">' + esc(cf.letters) + '</span></button><span>' + esc(cf.label || 'Class feat') + '</span><span class="sn">' + esc(cf.name) + '</span></div>' + slotHTML(C.featSlot || 'Feat augment', S.eq.feat, 'circ') + '</div><p class="hint">' + esc(cf.glossary) + '</p></div>';
     else s += '<div class="lcard"><h3>Class feat</h3><div class="slotrow">' + slotHTML('Class feat', S.eq.feat, 'circ') + '</div><p class="hint">' + esc(C.featNote || '') + '</p></div>';
     return s + '</div>';
   }
@@ -315,7 +315,7 @@
   function buildUrl() { var b = encode(); return '#/class/' + CID + (b && b !== 'eyJwIjp7fSwiYSI6e30sImUiOltudWxsLG51bGxdLCJmIjpudWxsfQ' ? '?b=' + b : ''); }
   function afterChange() { if (route.name === 'class' && $('#trees')) { paintTrees(); try { history.replaceState(null, '', buildUrl()); } catch (e) { /* file:// may refuse */ } } }
   main.addEventListener('click', function (e) {
-    var cft = e.target.closest('[data-cf]'); if (cft) { var cf = C.classFeat, html = plainCard(cf.name, 'Class feat', '', cf.desc, cf.stats); if (touchMode) openSheet(html); else tipFor(cft, html); return; }
+    var cft = e.target.closest('[data-cf]'); if (cft) { var cf = C.classFeat, html = plainCard(cf.name, cf.label || 'Class feat', '', cf.desc, cf.stats); if (touchMode) openSheet(html); else tipFor(cft, html); return; }
     var st = e.target.closest('[data-step]');
     if (st) { var k = st.getAttribute('data-key'); if (st.getAttribute('data-step') === '1') addPoint(k); else removePoint(k); afterChange(); return; }
     var rs = e.target.closest('[data-reset]'); if (rs) { resetState(rs.getAttribute('data-reset')); afterChange(); return; }
@@ -343,7 +343,7 @@
     if (t && (e.key === 'Backspace' || e.key === 'Delete' || e.key === '-')) { e.preventDefault(); var k = t.getAttribute('data-key'); if (!removePoint(k) && isEquipped(k)) unequip(k); afterChange(); }
   });
   function hoverTarget(e) { return e.target.closest && (e.target.closest('[data-cf]') || e.target.closest('.tile[data-key]')); }
-  function tipHtmlFor(el) { if (el.hasAttribute('data-cf')) { var cf = C.classFeat; return plainCard(cf.name, 'Class feat', '', cf.desc, cf.stats); } return cardHTML(NODES[el.getAttribute('data-key')]); }
+  function tipHtmlFor(el) { if (el.hasAttribute('data-cf')) { var cf = C.classFeat; return plainCard(cf.name, cf.label || 'Class feat', '', cf.desc, cf.stats); } return cardHTML(NODES[el.getAttribute('data-key')]); }
   main.addEventListener('mouseover', function (e) { if (touchMode) return; var el = hoverTarget(e); if (el) tipFor(el, tipHtmlFor(el)); });
   main.addEventListener('mouseout', function (e) { var el = hoverTarget(e); if (el && !el.contains(e.relatedTarget)) hideTip(); });
   main.addEventListener('focusin', function (e) { if (touchMode) return; var el = hoverTarget(e); if (el) tipFor(el, tipHtmlFor(el)); });
@@ -421,7 +421,7 @@
           });
         });
       });
-      if (cl.classFeat) INDEX.push({ label: cl.classFeat.name, sub: 'Class feat, ' + cn, href: '#/class/' + cid, text: (cl.classFeat.name + ' ' + cl.classFeat.desc).toLowerCase() });
+      if (cl.classFeat) INDEX.push({ label: cl.classFeat.name, sub: (cl.classFeat.label || 'Class feat') + ', ' + cn, href: '#/class/' + cid, text: (cl.classFeat.name + ' ' + cl.classFeat.desc).toLowerCase() });
     });
     D.coms.forEach(function (c) { INDEX.push({ label: c.name, sub: 'Class mod', href: '#/class-mods?hl=' + c.id, text: (c.name + ' ' + plain(c.desc)).toLowerCase() }); });
     Object.keys(D.gear).forEach(function (cat) { D.gear[cat].forEach(function (g) { INDEX.push({ label: g.name, sub: CAT[cat][1], href: '#/' + cat + '?hl=' + g.id, text: (g.name + ' ' + plain(g.desc) + ' ' + plain(g.flavor)).toLowerCase() }); }); });
