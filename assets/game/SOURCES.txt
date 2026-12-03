@@ -1,0 +1,8 @@
+Every image in this folder is a texture extracted from Borderlands 3's own pak files (OakGame/Content), exported to PNG with CUE4Parse (Bl3Dump --export) on 2026-12-03.
+portrait-*.png      /Game/UI/ECHO/ECHOPortrait<Name>_I1, /Game/PatchDLC/Dandelion/UI/ECHO/ECHOPortraitJack_I1, /Game/PatchDLC/Hibiscus/UI/ECHO/ECHOPortrait(Gaige|CursedWainwright)_I1
+type-*.png          /Game/UI/_Shared/ItemTypes/<Type>WeaponType, ClassModType, ArtifactType
+mfr-*.png           /Game/UI/_Shared/Manufacturers/ManufacturerIcons_I<n>
+vault-white.png     /Game/UI/Calibration/Vault_logo_white256
+vault-symbol.png    /Game/UI/_Shared/Textures/Menus/vaultsymbol
+class-*.png         /Game/UI/LoadCharacterMenu/4k/ClassIcon_<Class>_4k
+trimmed (transparent margins only)

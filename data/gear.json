@@ -7,21 +7,33 @@
    "desc": "Killing enemies builds a killstreak. While the streak lasts, this pistol deals bonus damage and splash radius, and every gyro that explodes spawns extra child projectiles that lob out and explode too.",
    "stats": [
     "[skillbold]Child Projectiles:[/skillbold] up to 3"
-   ]
+   ],
+   "type": "pistol",
+   "kindName": "Pistol",
+   "mfr": null,
+   "mfrName": null
   },
   {
    "id": "hand-frag",
    "name": "Hand Frag",
    "flavor": "It can hold so much!",
    "desc": "[skillbold]Reloading[/skillbold] fires a pellet blast; damage scales with the ammo reloaded. [skillbold]Alt-fire[/skillbold] switches to a shotgun mode with its own magazine.",
-   "stats": []
+   "stats": [],
+   "type": "smg",
+   "kindName": "SMG",
+   "mfr": "dahl",
+   "mfrName": "Dahl"
   },
   {
    "id": "riskrunner",
    "name": "Riskrunner",
    "flavor": "Charge your soul and let the electrons sing.",
    "desc": "Taking [skillbold]Shock[/skillbold] damage overcharges this weapon for 5 seconds: increased damage, infinite ammo and chain lightning that arcs to nearby enemies.",
-   "stats": []
+   "stats": [],
+   "type": "smg",
+   "kindName": "SMG",
+   "mfr": "dahl",
+   "mfrName": "Dahl"
   }
  ],
  "shields": [

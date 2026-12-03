@@ -1,0 +1,1578 @@
+{
+ "trees": [
+  {
+   "id": "reckoning",
+   "name": "Reckoning",
+   "action": "Crimson Tithe",
+   "colors": {
+    "FrameColorHeader": [
+     230,
+     130,
+     248
+    ],
+    "FrameColorBackground": [
+     76,
+     18,
+     96
+    ],
+    "IconColor": [
+     232,
+     93,
+     229
+    ]
+   },
+   "tiers": [
+    {
+     "index": 0,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "ActionSkill",
+       "max": 0,
+       "type": "action",
+       "name": "Crimson Tithe",
+       "title": "Crimson Tithe",
+       "desc": "Wainwright crushes a heart and is [skillbold]fully healed[/skillbold], then gains [skillbold]Life Steal[/skillbold] and [skillbold]Bonus Kinetic Damage[/skillbold] while his Health drains. It ends at 10% Health or on a second press.",
+       "stats": [
+        "Life Steal: [skillbold]12%[/skillbold]",
+        "Bonus Kinetic Damage: [skillbold]30%[/skillbold]",
+        "Health Drain: [skillbold]1% to 8%[/skillbold] per second",
+        "Cooldown: [skillbold]45 seconds[/skillbold]"
+       ],
+       "icon": "skillIconOperative_MntsCannon.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 1,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_RedInk",
+       "name": "Red Ink",
+       "desc": "Wainwright gains [skillbold]Debt[/skillbold] whenever he loses Health. Each stack of Debt grants increased [skillbold]Gun Damage[/skillbold]. Debt is kept when he heals and decays one stack at a time once he stops gaining it.",
+       "stats": [
+        "[skillbold]Debt:[/skillbold] 1 per 3% Health lost",
+        "[skillbold]Gun Damage:[/skillbold] +0.6% per rank per stack",
+        "[skillbold]Maximum Stacks:[/skillbold] 10",
+        "[skillbold]Decay Delay:[/skillbold] 8 seconds"
+       ],
+       "icon": "skillIconWJ_AcrRedInk.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_Interest",
+       "name": "Interest",
+       "desc": "Wainwright gains [skillbold]Life Steal[/skillbold] with his guns, and more for each stack of [skillbold]Debt[/skillbold].",
+       "stats": [
+        "[skillbold]Life Steal:[/skillbold] +0.4% per rank",
+        "[skillbold]Life Steal:[/skillbold] +0.12% per rank per stack"
+       ],
+       "icon": "skillIconWJ_AcrInterest.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_HardCurrency",
+       "name": "Hard Currency",
+       "desc": "Wainwright's attacks deal [skillbold]Bonus Kinetic Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Bonus Kinetic Damage:[/skillbold] +4% per rank of damage dealt"
+       ],
+       "icon": "skillIconWJ_AcrHardCurrency.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 2,
+     "unlock": 5,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_Windfall",
+       "name": "Windfall",
+       "desc": "When Wainwright kills an enemy, the damage beyond what it took to kill it is restored as [skillbold]Health[/skillbold].",
+       "stats": [
+        "[skillbold]Overkill Restored:[/skillbold] up to 5% per rank of Maximum Health"
+       ],
+       "icon": "skillIconWJ_AcrWindfall.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_Reprisal",
+       "name": "Reprisal",
+       "desc": "Enemies that damage Wainwright start to [skillbold]Bleed[/skillbold], taking that damage again over a few seconds.",
+       "stats": [
+        "[skillbold]Bleed Damage:[/skillbold] 33.33% per rank of damage taken",
+        "[skillbold]Duration:[/skillbold] 4 seconds",
+        "[skillbold]Cap:[/skillbold] 5% of the enemy's Maximum Health"
+       ],
+       "icon": "skillIconWJ_AcrReprisal.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_Collection",
+       "name": "Collection",
+       "desc": "[skillbold]Kill Skill[/skillbold]. Wainwright gains increased [skillbold]Gun Damage[/skillbold]. Killing an enemy adds a stack of [skillbold]Debt[/skillbold].",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +1% per rank"
+       ],
+       "icon": "skillIconWJ_AcrCollection.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Hemorrhage",
+       "desc": "Enemies damaged by Wainwright during [actionskill]Crimson Tithe[/actionskill] bleed, taking part of the damage again over time. Crimson Tithe's [skillbold]Life Steal[/skillbold] also applies to the bleed.",
+       "stats": [
+        "Bleed Damage: [skillbold]30%[/skillbold] over [skillbold]3 seconds[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrFeast.png"
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "unlock": 10,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_PackedHouse",
+       "name": "Packed House",
+       "desc": "Wainwright gains increased [skillbold]Gun Damage[/skillbold] for each enemy near him.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +0.8% per rank per enemy",
+        "[skillbold]Maximum Enemies:[/skillbold] 5",
+        "[skillbold]Range:[/skillbold] 10 m"
+       ],
+       "icon": "skillIconWJ_AcrPackedHouse.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "id": "GG_Bankruptcy",
+       "name": "Bankruptcy",
+       "desc": "When Wainwright's [skillbold]Shield[/skillbold] breaks, he releases a [skillbold]Kinetic Nova[/skillbold] as strong as the Shield he lost and gains [skillbold]Debt[/skillbold].",
+       "stats": [
+        "[skillbold]Nova Damage:[/skillbold] 100% of the Shield lost",
+        "[skillbold]Debt:[/skillbold] 3",
+        "[skillbold]Cooldown:[/skillbold] 12 seconds"
+       ],
+       "icon": "skillIconWJ_AcrBankruptcy.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_BadDebts",
+       "name": "Bad Debts",
+       "desc": "Wainwright deals increased damage to enemies suffering a [skillbold]Damage over Time[/skillbold] effect.",
+       "stats": [
+        "[skillbold]Damage:[/skillbold] +4% per rank"
+       ],
+       "icon": "skillIconWJ_AcrBadDebts.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Grace Period",
+       "desc": "[actionskill]Crimson Tithe's[/actionskill] Health drain does not start right away.",
+       "stats": [
+        "Delay: [skillbold]3 seconds[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrOverstay.png"
+      },
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Open Heart",
+       "desc": "Crushing the heart in [actionskill]Crimson Tithe[/actionskill] releases a [skillbold]Kinetic Nova[/skillbold]. The lower Wainwright's Health was, the more damage it deals.\n\nNova Damage: up to [skillbold]+300%[/skillbold] at low Health",
+       "stats": [],
+       "group": "action",
+       "icon": "skillIconWJ_AcrOpenHeart.png"
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "unlock": 15,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_MarginCall",
+       "name": "Margin Call",
+       "desc": "Wainwright can hold more [skillbold]Debt[/skillbold], and it takes longer to start decaying.",
+       "stats": [
+        "[skillbold]Maximum Stacks:[/skillbold] +1 per rank",
+        "[skillbold]Decay Delay:[/skillbold] +1.2 per rank seconds"
+       ],
+       "icon": "skillIconWJ_AcrMarginCall.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_BloodTax",
+       "name": "Blood Tax",
+       "desc": "Wainwright's [skillbold]Splash[/skillbold] and [skillbold]Damage over Time[/skillbold] damage gain [skillbold]Life Steal[/skillbold], and more for each stack of [skillbold]Debt[/skillbold].",
+       "stats": [
+        "[skillbold]Life Steal:[/skillbold] +0.33% per rank",
+        "[skillbold]Life Steal:[/skillbold] +0.1% per rank per stack"
+       ],
+       "icon": "skillIconWJ_AcrBloodTax.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_EstateFire",
+       "name": "Estate Sale",
+       "desc": "[skillbold]Kill Skill[/skillbold]. Wainwright deals increased [skillbold]Splash Damage[/skillbold]. Killing an enemy makes it burst, dealing [skillbold]Kinetic Splash Damage[/skillbold] to enemies nearby. The burst deals double damage if the enemy was [skillbold]Bleeding[/skillbold].",
+       "stats": [
+        "[skillbold]Splash Damage:[/skillbold] +3.33% per rank",
+        "[skillbold]Burst Damage:[/skillbold] 6.67% per rank of the enemy's Maximum Health",
+        "[skillbold]Burst Cooldown:[/skillbold] 0.5 seconds"
+       ],
+       "icon": "skillIconWJ_AcrEstateFire.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Absolution",
+       "desc": "Killing an enemy during [actionskill]Crimson Tithe[/actionskill] resets its Health drain to the starting rate.",
+       "stats": [],
+       "group": "action",
+       "icon": "skillIconWJ_AcrAbsolution.png"
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "unlock": 20,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_BloodWard",
+       "name": "Blood Ward",
+       "desc": "Part of Wainwright's [skillbold]Shield Capacity[/skillbold] is converted into [skillbold]Maximum Health[/skillbold].",
+       "stats": [
+        "[skillbold]Shield Converted:[/skillbold] +9% per rank",
+        "[skillbold]Maximum:[/skillbold] 90%"
+       ],
+       "icon": "skillIconWJ_AcrBloodWard.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_Liquidation",
+       "name": "Liquidation",
+       "desc": "Wainwright deals increased damage to enemies below 30% Health. Killing one restores some of his [skillbold]Shield[/skillbold].",
+       "stats": [
+        "[skillbold]Damage:[/skillbold] +10% per rank",
+        "[skillbold]Shield Restored:[/skillbold] 3.33% per rank"
+       ],
+       "icon": "skillIconWJ_AcrLiquidation.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_HardBargain",
+       "name": "Hard Bargain",
+       "desc": "Wainwright gains [skillbold]Damage Reduction[/skillbold] for each stack of [skillbold]Debt[/skillbold].",
+       "stats": [
+        "[skillbold]Damage Reduction:[/skillbold] +0.67% per rank per stack",
+        "[skillbold]Maximum:[/skillbold] 20%"
+       ],
+       "icon": "skillIconWJ_AcrHardBargain.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Coagulant",
+       "desc": "When [actionskill]Crimson Tithe[/actionskill] ends, Wainwright gains [skillbold]Damage Reduction[/skillbold] for a few seconds.",
+       "stats": [
+        "Damage Reduction: [skillbold]30%[/skillbold]",
+        "Duration: [skillbold]5 seconds[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrCoagulant.png"
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "unlock": 25,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "id": "GG_TheReckoning",
+       "name": "The Reckoning",
+       "desc": "While Wainwright holds his maximum [skillbold]Debt[/skillbold], his next kill spends every stack: the enemy explodes, dealing [skillbold]Kinetic Splash Damage[/skillbold] for each stack, and Wainwright restores [skillbold]Health[/skillbold] for each stack.",
+       "stats": [
+        "[skillbold]Explosion Damage:[/skillbold] 10% of Max Health per stack",
+        "[skillbold]Health Restored:[/skillbold] 2% per stack"
+       ],
+       "icon": "skillIconWJ_AcrTheReckoning.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ClassAbility",
+       "max": 0,
+       "type": "augment",
+       "name": "Overdrawn",
+       "desc": "Each stack of [skillbold]Debt[/skillbold] counts as missing Health when [skillbold]Bloodline[/skillbold] works out Wainwright's tier. His actual Health is not changed.",
+       "stats": [
+        "Missing Health per Debt: [skillbold]2%[/skillbold]",
+        "Maximum: [skillbold]20%[/skillbold]"
+       ],
+       "flavor": "Paid for in advance.",
+       "group": "feat",
+       "icon": "skillIconWJ_AcrOverdrawn.png"
+      }
+     ]
+    }
+   ],
+   "code": "REC",
+   "c": "230 130 248"
+  },
+  {
+   "id": "powder",
+   "name": "Powder & Lead",
+   "action": "Powder Keg",
+   "colors": {
+    "FrameColorHeader": [
+     255,
+     220,
+     151
+    ],
+    "FrameColorBackground": [
+     233,
+     159,
+     1
+    ],
+    "IconColor": [
+     233,
+     159,
+     1
+    ]
+   },
+   "tiers": [
+    {
+     "index": 0,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "ActionSkill",
+       "max": 0,
+       "type": "action",
+       "name": "Powder Keg",
+       "title": "Powder Keg",
+       "desc": "Wainwright lobs a Jakobs powder keg at his crosshairs or his target. It detonates on impact, or early when shot, adding half of the bullet's damage to the blast. The lower his Health, the wider the blast; at 10% Health or below, each charge throws two kegs.\n\nHolds [skillbold]2 charges[/skillbold].",
+       "stats": [],
+       "icon": "skillIconOperative_DigiClone.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 1,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_HeavyOrdnance",
+       "name": "Heavy Ordnance",
+       "desc": "Wainwright gains increased [skillbold]Splash Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Splash Damage:[/skillbold] +4% per rank"
+       ],
+       "icon": "skillIconWJ_AcrHeavyOrdnance.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_Broadside",
+       "name": "Broadside",
+       "desc": "Wainwright gains increased [skillbold]Shotgun Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Shotgun Damage:[/skillbold] +4% per rank"
+       ],
+       "icon": "skillIconWJ_AcrBroadside.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_DeepPockets",
+       "name": "Deep Pockets",
+       "desc": "Wainwright gains increased [skillbold]Magazine Size[/skillbold].",
+       "stats": [
+        "[skillbold]Magazine Size:[/skillbold] +8% per rank"
+       ],
+       "icon": "skillIconWJ_AcrDeepPockets.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 2,
+     "unlock": 5,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_CloseQuarters",
+       "name": "Close Quarters",
+       "desc": "Wainwright deals increased [skillbold]Gun Damage[/skillbold] to enemies close to him.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +4% per rank",
+        "[skillbold]Range:[/skillbold] 8 m"
+       ],
+       "icon": "skillIconWJ_AcrCloseQuarters.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_ShockAndAwe",
+       "name": "Shock and Awe",
+       "desc": "Enemies hit by Wainwright's [skillbold]Splash Damage[/skillbold] deal less damage for a few seconds.",
+       "stats": [
+        "[skillbold]Enemy Damage:[/skillbold] 5% per rank",
+        "[skillbold]Duration:[/skillbold] 3 seconds"
+       ],
+       "icon": "skillIconWJ_AcrShockAndAwe.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_PowderBurns",
+       "name": "Powder Burns",
+       "desc": "Wainwright's [skillbold]Splash Damage[/skillbold] has a chance to set enemies on fire, dealing part of the hit again as [skillbold]Incendiary Damage[/skillbold] over time.",
+       "stats": [
+        "[skillbold]Ignite Chance:[/skillbold] 4% per rank",
+        "[skillbold]Burn Damage:[/skillbold] 50% of the hit over [skillbold]3 seconds[/skillbold]"
+       ],
+       "icon": "skillIconWJ_AcrPowderBurns.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Tar Keg",
+       "desc": "[actionskill]Powder Keg's[/actionskill] blast leaves a patch of tar that [skillbold]Slows[/skillbold] enemies in it. [fire]Fire[/fire] ignites the patch, and it burns until it is gone.",
+       "stats": [
+        "Slow: [skillbold]30%[/skillbold]",
+        "Patch Duration: [skillbold]6 seconds[/skillbold]",
+        "Burn: [skillbold]50%[/skillbold] of keg damage over the time left"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrTrapCard.png"
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "unlock": 10,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "id": "GG_SpareKegs",
+       "name": "Spare Kegs",
+       "desc": "Wainwright carries an extra grenade, and his grenades deal increased [skillbold]Grenade Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Grenade Capacity:[/skillbold] +1",
+        "[skillbold]Grenade Damage:[/skillbold] +15%"
+       ],
+       "icon": "skillIconWJ_AcrSpareKegs.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_RoughCompany",
+       "name": "Rough Company",
+       "desc": "[skillbold]Kill Skill[/skillbold]. Wainwright gains increased [skillbold]Gun Damage[/skillbold]. After killing an enemy, he gains increased [skillbold]Fire Rate[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +1% per rank"
+       ],
+       "icon": "skillIconWJ_AcrRoughCompany.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_WideLoad",
+       "name": "Wide Load",
+       "desc": "Wainwright's [skillbold]Splash Damage[/skillbold] covers a larger area and has a chance to double in size.",
+       "stats": [
+        "[skillbold]Splash Radius:[/skillbold] +3.33% per rank",
+        "[skillbold]Double Radius Chance:[/skillbold] 5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrWideLoad.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Dual Detonation",
+       "desc": "A keg shot in flight detonates twice. The second blast follows at the same spot.",
+       "stats": [
+        "Second Blast: [skillbold]60%[/skillbold] damage, [skillbold]0.5 seconds[/skillbold] later"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrSchadenfreude.png"
+      },
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Shrapnel",
+       "desc": "[actionskill]Powder Keg's[/actionskill] blast sends shards into nearby enemies.",
+       "stats": [
+        "Shard Damage: [skillbold]30%[/skillbold] of blast damage each",
+        "Shards: [skillbold]up to 3[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrProvoke.png"
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "unlock": 15,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_AmmoSpillage",
+       "name": "Ammo Spillage",
+       "desc": "Wainwright's [skillbold]Splash Damage[/skillbold] has a chance to return a round to his magazine.",
+       "stats": [
+        "[skillbold]Chance:[/skillbold] 3.33% per rank",
+        "[skillbold]Cooldown:[/skillbold] 1 second"
+       ],
+       "icon": "skillIconWJ_AcrAmmoSpillage.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_Rattled",
+       "name": "Rattled",
+       "desc": "Wainwright's [skillbold]Splash Damage[/skillbold] leaves enemies [skillbold]Rattled[/skillbold] for a few seconds. Rattled enemies take increased [skillbold]Gun Damage[/skillbold] from him.",
+       "stats": [
+        "[skillbold]Gun Damage Taken:[/skillbold] +2.67% per rank",
+        "[skillbold]Duration:[/skillbold] 3 seconds"
+       ],
+       "icon": "skillIconWJ_AcrRattled.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_KeepYourFeet",
+       "name": "Keep Your Feet",
+       "desc": "Dealing [skillbold]Splash Damage[/skillbold] grants Wainwright increased [skillbold]Movement Speed[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Movement Speed:[/skillbold] +6.67% per rank",
+        "[skillbold]Duration:[/skillbold] 4 seconds"
+       ],
+       "icon": "skillIconWJ_AcrKeepYourFeet.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Bigger Bang",
+       "desc": "[actionskill]Powder Keg's[/actionskill] blast is larger and hits harder, but the skill holds one fewer charge.",
+       "stats": [
+        "Blast Radius: [skillbold]+40%[/skillbold]",
+        "Blast Damage: [skillbold]+40%[/skillbold]",
+        "Maximum Charges: [skillbold]-1[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrPanicButton.png"
+      },
+      {
+       "layout": "RightWing",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "name": "Rolling Thunder",
+       "desc": "[actionskill]Powder Keg[/actionskill] throws three kegs in a row.",
+       "stats": [
+        "Kegs: [skillbold]3[/skillbold]",
+        "Damage per Keg: [skillbold]50%[/skillbold]"
+       ],
+       "icon": "skillIconWJ_AcrOldU.png"
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "unlock": 20,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_CrowdPleaser",
+       "name": "Crowd Pleaser",
+       "desc": "Wainwright deals increased damage to enemies that are [skillbold]Slowed[/skillbold], [skillbold]Frozen[/skillbold], knocked up or [skillbold]Rattled[/skillbold].",
+       "stats": [
+        "[skillbold]Damage:[/skillbold] +6.67% per rank"
+       ],
+       "icon": "skillIconWJ_AcrCrowdPleaser.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_Demolitionist",
+       "name": "Demolitionist",
+       "desc": "[skillbold]Kill Skill[/skillbold]. Wainwright gains increased [skillbold]Splash Damage[/skillbold], and more after killing an enemy.",
+       "stats": [
+        "[skillbold]Splash Damage:[/skillbold] +3.33% per rank"
+       ],
+       "icon": "skillIconWJ_AcrDemolitionist.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_BlastPadding",
+       "name": "Blast Padding",
+       "desc": "Wainwright takes less [skillbold]Splash Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Splash Damage Resistance:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrBlastPadding.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 6,
+     "unlock": 25,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "id": "GG_CleanSweep",
+       "name": "Clean Sweep",
+       "desc": "Killing an enemy with [skillbold]Splash Damage[/skillbold] sets off a second explosion around it. The second explosion cannot set off another.",
+       "stats": [
+        "[skillbold]Explosion Damage:[/skillbold] 35% of the killing hit",
+        "[skillbold]Cooldown:[/skillbold] 2 seconds"
+       ],
+       "icon": "skillIconWJ_AcrCleanSweep.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ClassAbility",
+       "max": 0,
+       "type": "augment",
+       "name": "Powder Crown",
+       "desc": "Each active [skillbold]Bloodline[/skillbold] tier grants [skillbold]Splash Damage[/skillbold].",
+       "stats": [
+        "Splash Damage: [skillbold]+3%[/skillbold] per tier",
+        "Last tier: [skillbold]+22.5%[/skillbold]"
+       ],
+       "flavor": "The bigger the bang, the better the gentleman.",
+       "group": "feat",
+       "icon": "skillIconWJ_AcrPowderCrown.png"
+      },
+      {
+       "layout": "LeftWing",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "name": "Cluster Keg",
+       "desc": "A keg shot in flight splits into mini-kegs that each explode on impact. With [skillbold]Dual Detonation[/skillbold], both detonations split.",
+       "stats": [
+        "Mini-Kegs: [skillbold]3[/skillbold] per detonation",
+        "Mini-Keg Damage: [skillbold]40%[/skillbold] each"
+       ],
+       "icon": "skillIconWJ_AcrDistractionPrinciple.png"
+      }
+     ]
+    }
+   ],
+   "code": "PWL",
+   "c": "255 220 151"
+  },
+  {
+   "id": "due",
+   "name": "Due Process",
+   "action": "Be Still My Beating Heart",
+   "colors": {
+    "FrameColorHeader": [
+     197,
+     255,
+     151
+    ],
+    "FrameColorBackground": [
+     49,
+     251,
+     9
+    ],
+    "IconColor": [
+     63,
+     253,
+     2
+    ]
+   },
+   "tiers": [
+    {
+     "index": 0,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "ActionSkill",
+       "max": 0,
+       "type": "action",
+       "name": "Be Still My Beating Heart",
+       "title": "Be still my beating heart",
+       "desc": "Wainwright plants a [actionskill]Horror Pylon[/actionskill] that [skillbold]records 30%[/skillbold] of the damage he deals near it. Press {OakPC_ActionSkill} again to detonate part of it and move it.",
+       "stats": [
+        "Detonation: [skillbold]25%[/skillbold] on a move, [skillbold]100%[/skillbold] at the end",
+        "Duration: [skillbold]25 seconds[/skillbold]"
+       ],
+       "icon": "skillIconOperative_DeployBarrier.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 1,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_LongAccount",
+       "name": "Long Account",
+       "desc": "Wainwright gains increased [skillbold]Gun Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +3% per rank"
+       ],
+       "icon": "skillIconWJ_AcrLongAccount.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_QuickTurnover",
+       "name": "Quick Turnover",
+       "desc": "Wainwright gains increased [skillbold]Fire Rate[/skillbold].",
+       "stats": [
+        "[skillbold]Fire Rate:[/skillbold] +2% per rank"
+       ],
+       "icon": "skillIconWJ_AcrQuickTurnover.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_PromptPayment",
+       "name": "Prompt Payment",
+       "desc": "Wainwright gains increased [skillbold]Reload Speed[/skillbold].",
+       "stats": [
+        "[skillbold]Reload Speed:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrPromptPayment.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 2,
+     "unlock": 5,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_DueDiligence",
+       "name": "Due Diligence",
+       "desc": "Each of Wainwright's gun hits grants a stack of [skillbold]Gun Damage[/skillbold]. Stacks refresh with every hit.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +0.6% per rank per stack",
+        "[skillbold]Maximum Stacks:[/skillbold] 5",
+        "[skillbold]Duration:[/skillbold] 3 seconds"
+       ],
+       "icon": "skillIconWJ_AcrDueDiligence.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_LateFees",
+       "name": "Late Fees",
+       "desc": "Hitting the same enemy 5 times within 4 seconds makes it take increased damage from Wainwright for a few seconds.",
+       "stats": [
+        "[skillbold]Damage Taken:[/skillbold] +2% per rank",
+        "[skillbold]Duration:[/skillbold] 4 seconds"
+       ],
+       "icon": "skillIconWJ_AcrLateFees.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_BalanceDue",
+       "name": "The Balance Due",
+       "desc": "Enemies suffering [skillbold]Late Fees[/skillbold] deal less damage to Wainwright.",
+       "stats": [
+        "[skillbold]Enemy Damage:[/skillbold] 5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrBalanceDue.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Death Tax",
+       "desc": "Kills within [skillbold]12 m[/skillbold] of the [actionskill]Horror Pylon[/actionskill] add part of the dead enemy's Maximum Health to its stored damage.",
+       "stats": [
+        "Stored per Kill: [skillbold]10%[/skillbold] of its Max Health",
+        "Range: [skillbold]12 m[/skillbold]",
+        "Replaces: [skillbold]Eldritch Ledger[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrChargedRelay.png"
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "unlock": 10,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_CompoundGrowth",
+       "name": "Compound Interest",
+       "desc": "While Wainwright keeps hitting enemies with his guns, he gains increasing [skillbold]Gun Damage[/skillbold]. The bonus lasts a few seconds after he stops.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +0.4% per rank per second",
+        "[skillbold]Maximum:[/skillbold] 5 seconds",
+        "[skillbold]Lingers:[/skillbold] 3 seconds"
+       ],
+       "icon": "skillIconWJ_AcrCompoundGrowth.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_DeepReserves",
+       "name": "Deep Reserves",
+       "desc": "Wainwright gains increased [skillbold]Magazine Size[/skillbold].",
+       "stats": [
+        "[skillbold]Magazine Size:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrDeepReserves.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_MeasuredPace",
+       "name": "Measured Pace",
+       "desc": "After 2 seconds of continuous fire, Wainwright gains increased [skillbold]Fire Rate[/skillbold] until he reloads or stops firing.",
+       "stats": [
+        "[skillbold]Fire Rate:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrMeasuredPace.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Violent Harvest",
+       "desc": "Enemies killed near the [actionskill]Pylon[/actionskill] extend its duration by [skillbold]1 second[/skillbold], up to [skillbold]5 seconds[/skillbold] per cast.",
+       "stats": [
+        "Duration per Kill: [skillbold]+1 second[/skillbold] (max 5)"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrStressTest.png"
+      },
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Settling Dread",
+       "desc": "The longer the [actionskill]Pylon[/actionskill] stays in one place, the wider its detonations grow, up to [skillbold]+50%[/skillbold].",
+       "stats": [
+        "Detonation Radius: [skillbold]up to +50%[/skillbold]",
+        "Full Size After: [skillbold]12 seconds[/skillbold] in one spot",
+        "Resets: [skillbold]when the Pylon moves[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrElectromagneticTherapy.png"
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "unlock": 15,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_FinalNotice",
+       "name": "Final Notice",
+       "desc": "Reloading from an empty magazine grants Wainwright increased [skillbold]Gun Damage[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +6.67% per rank",
+        "[skillbold]Duration:[/skillbold] 5 seconds"
+       ],
+       "icon": "skillIconWJ_AcrFinalNotice.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_ArrearsAccount",
+       "name": "Account in Arrears",
+       "desc": "Wainwright deals increased [skillbold]Gun Damage[/skillbold] to enemies suffering [skillbold]Late Fees[/skillbold].",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +3% per rank"
+       ],
+       "icon": "skillIconWJ_AcrArrearsAccount.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_RollingBalance",
+       "name": "Rolling Balance",
+       "desc": "Reloading with at least 25% of the magazine left grants Wainwright increased [skillbold]Fire Rate[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Fire Rate:[/skillbold] +6.67% per rank",
+        "[skillbold]Duration:[/skillbold] 3 seconds"
+       ],
+       "icon": "skillIconWJ_AcrRollingBalance.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Grave Shockwave",
+       "desc": "Moving the [actionskill]Pylon[/actionskill] splits its detonation: part where it stood, part where it lands.",
+       "stats": [
+        "Move Detonation: [skillbold]15%[/skillbold] of recorded damage at each spot"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrDeterrenceField.png"
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "unlock": 20,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_GoodStanding",
+       "name": "Good Standing",
+       "desc": "[skillbold]Kill Skill[/skillbold]. Wainwright gains increased [skillbold]Reload Speed[/skillbold], and more after killing an enemy.",
+       "stats": [
+        "[skillbold]Reload Speed:[/skillbold] +1% per rank"
+       ],
+       "icon": "skillIconWJ_AcrGoodStanding.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_CarryForward",
+       "name": "Carry Forward",
+       "desc": "Killing an enemy extends Wainwright's active [skillbold]Due Process[/skillbold] bonuses.",
+       "stats": [
+        "[skillbold]Extension:[/skillbold] +0.33 per rank seconds",
+        "[skillbold]Maximum:[/skillbold] 5 seconds per bonus"
+       ],
+       "icon": "skillIconWJ_AcrCarryForward.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_FreshAccounts",
+       "name": "Fresh Accounts",
+       "desc": "Wainwright deals increased [skillbold]Gun Damage[/skillbold] to enemies he has not hit in the last 5 seconds.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrFreshAccounts.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 6,
+     "unlock": 25,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "id": "GG_TheLongGame",
+       "name": "The Long Game",
+       "desc": "Applying fresh [skillbold]Late Fees[/skillbold] to 3 different enemies within 8 seconds grants [skillbold]Maturity[/skillbold]: increased [skillbold]Gun Damage[/skillbold] and [skillbold]Fire Rate[/skillbold] for a few seconds. Each shot that damages a [skillbold]Boss[/skillbold] also has a small chance to grant it.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +20%",
+        "[skillbold]Fire Rate:[/skillbold] +15%",
+        "[skillbold]Duration:[/skillbold] 6 seconds",
+        "[skillbold]Boss Chance:[/skillbold] 1% per shot",
+        "[skillbold]Cooldown:[/skillbold] 12 seconds"
+       ],
+       "icon": "skillIconWJ_AcrTheLongGame.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ClassAbility",
+       "max": 0,
+       "type": "augment",
+       "name": "Empty Coffers",
+       "desc": "Each active [skillbold]Bloodline[/skillbold] tier grants [skillbold]Fire Rate[/skillbold] and [skillbold]Reload Speed[/skillbold], but his magazines are halved. Emptying a magazine and reloading grants [skillbold]Gun Damage[/skillbold].",
+       "stats": [
+        "Per tier: [skillbold]+2%[/skillbold] Fire Rate, [skillbold]+5%[/skillbold] Reload",
+        "Empty reload: [skillbold]+3%[/skillbold] Gun Damage per tier, [skillbold]5s[/skillbold]",
+        "Magazine Size: [skillbold]-50%[/skillbold]"
+       ],
+       "flavor": "Spend it before it is gone.",
+       "group": "feat",
+       "icon": "skillIconWJ_AcrEmptyCoffers.png"
+      }
+     ]
+    }
+   ],
+   "code": "DUE",
+   "c": "197 255 151"
+  },
+  {
+   "id": "oldblood",
+   "name": "Old Blood",
+   "action": "Cold Snap",
+   "colors": {
+    "FrameColorHeader": [
+     151,
+     221,
+     255
+    ],
+    "FrameColorBackground": [
+     35,
+     173,
+     240
+    ],
+    "IconColor": [
+     54,
+     255,
+     255
+    ]
+   },
+   "tiers": [
+    {
+     "index": 0,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "ActionSkill",
+       "max": 0,
+       "type": "action",
+       "name": "Cold Snap",
+       "title": "Cold Snap",
+       "desc": "Wainwright spends part of his [skillbold]Shield[/skillbold] on a [cryo]Cryo[/cryo] nova. Enemies caught are [cryo]Slowed[/cryo] and take [cryo]Cryo Damage[/cryo] over time; already Slowed enemies are [cryo]Frozen[/cryo]. Bonus Damage grows with the Shield spent.",
+       "stats": [
+        "Charges: [skillbold]3[/skillbold]",
+        "Radius: [skillbold]8 m[/skillbold]",
+        "Shield Spent: [skillbold]40%[/skillbold] of max Shield (or what is left)"
+       ],
+       "icon": null
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 1,
+     "unlock": 0,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_OldWall",
+       "name": "Old Wall",
+       "desc": "Wainwright gains increased [skillbold]Shield Capacity[/skillbold].",
+       "stats": [
+        "[skillbold]Shield Capacity:[/skillbold] +4% per rank"
+       ],
+       "icon": "skillIconWJ_AcrOldWall.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_ReadyForWar",
+       "name": "Ready for War",
+       "desc": "Wainwright gains increased [skillbold]Shield Recharge Rate[/skillbold].",
+       "stats": [
+        "[skillbold]Shield Recharge Rate:[/skillbold] +10% per rank"
+       ],
+       "icon": "skillIconWJ_AcrReadyForWar.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_PatientGuard",
+       "name": "Patient Guard",
+       "desc": "Wainwright's [skillbold]Shield[/skillbold] starts recharging sooner.",
+       "stats": [
+        "[skillbold]Shield Recharge Delay:[/skillbold] +8% per rank"
+       ],
+       "icon": "skillIconWJ_AcrPatientGuard.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 2,
+     "unlock": 5,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_FullMeasure",
+       "name": "Full Measure",
+       "desc": "While Wainwright's [skillbold]Shield[/skillbold] is full, he gains increased [skillbold]Fire Rate[/skillbold].",
+       "stats": [
+        "[skillbold]Fire Rate:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrFullMeasure.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_HoldTheLine",
+       "name": "Hold the Line",
+       "desc": "While Wainwright's [skillbold]Shield[/skillbold] is depleted, he gains increased [skillbold]Gun Damage[/skillbold] and [skillbold]Reload Speed[/skillbold].",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +3% per rank",
+        "[skillbold]Reload Speed:[/skillbold] +3% per rank"
+       ],
+       "icon": "skillIconWJ_AcrHoldTheLine.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_HymnalO",
+       "name": "Hymnal",
+       "desc": "Wainwright gains increased [skillbold]Action Skill Cooldown Rate[/skillbold].",
+       "stats": [
+        "[skillbold]Cooldown Rate:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrHymnalO.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Deep Roots",
+       "desc": "Cold Snap [cryo]Freezes[/cryo] last longer.\n\nFreeze Duration: [skillbold]4 seconds[/skillbold]\nSlowed enemies stay frozen twice as long.",
+       "stats": [
+        "[skillbold]Converts SNTNL Weapon Damage to Cryo[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrCryoBullets.png"
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "unlock": 10,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_Unbroken",
+       "name": "Unbroken",
+       "desc": "When Wainwright's [skillbold]Shield[/skillbold] breaks, he gains increased [skillbold]Gun Damage[/skillbold] and [skillbold]Damage Reduction[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +6.67% per rank",
+        "[skillbold]Damage Reduction:[/skillbold] +6.67% per rank",
+        "[skillbold]Duration:[/skillbold] 5 seconds",
+        "[skillbold]Cooldown:[/skillbold] 15 seconds"
+       ],
+       "icon": "skillIconWJ_AcrUnbroken.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_AdaptiveTemper",
+       "name": "Adaptive Temper",
+       "desc": "After taking elemental damage, Wainwright gains resistance to that element for a few seconds.",
+       "stats": [
+        "[skillbold]Resistance:[/skillbold] +6.67% per rank",
+        "[skillbold]Duration:[/skillbold] 4 seconds"
+       ],
+       "icon": "skillIconWJ_AcrAdaptiveTemper.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_EmptyVessel",
+       "name": "Empty Vessel",
+       "desc": "Damage from Wainwright's [skillbold]Shield[/skillbold] grows for every 1% of a standard Shield for his level that he is missing.",
+       "stats": [
+        "[skillbold]Shield Damage:[/skillbold] +0.12% per rank per 1% missing",
+        "[skillbold]Maximum:[/skillbold] +24% per rank"
+       ],
+       "icon": "skillIconWJ_AcrEmptyVessel.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Aftershock Rhythm",
+       "desc": "A second, smaller [cryo]Cryo[/cryo] nova follows the first.",
+       "stats": [
+        "Aftershock Damage: [skillbold]50%[/skillbold]",
+        "Aftershock Delay: [skillbold]1 second[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrStaticField.png"
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "unlock": 15,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_LastBastion",
+       "name": "Last Bastion",
+       "desc": "When a single hit takes at least 30% of Wainwright's [skillbold]Shield[/skillbold], part of it is restored over a few seconds.",
+       "stats": [
+        "[skillbold]Shield Restored:[/skillbold] 5% per rank over [skillbold]3 seconds[/skillbold]",
+        "[skillbold]Cooldown:[/skillbold] 10 seconds"
+       ],
+       "icon": "skillIconWJ_AcrLastBastion.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_ColdDividend",
+       "name": "Cold Dividend",
+       "desc": "Using [skillbold]Cold Snap[/skillbold] grants increased [skillbold]Shield Recharge Rate[/skillbold] and a shorter [skillbold]Shield Recharge Delay[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Shield Recharge Rate:[/skillbold] +10% per rank",
+        "[skillbold]Shield Recharge Delay:[/skillbold] 16.67% per rank",
+        "[skillbold]Duration:[/skillbold] 4 seconds"
+       ],
+       "icon": "skillIconWJ_AcrColdDividend.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_OldScars",
+       "name": "Old Scars",
+       "desc": "While Wainwright's [skillbold]Shield[/skillbold] is below 50%, he gains increased [skillbold]Gun Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +2% per rank"
+       ],
+       "icon": "skillIconWJ_AcrOldScars.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "LeftWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Cold Storage",
+       "desc": "Cold Snap deals [skillbold]more damage[/skillbold] for each charge you are still holding.",
+       "stats": [
+        "Damage per stored charge: [skillbold]+10%[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrRocketUpgrade.png"
+      },
+      {
+       "layout": "RightWing",
+       "display": "ModPrimary",
+       "max": 0,
+       "type": "augment",
+       "name": "Old Dreams",
+       "desc": "Cold Snap returns part of the [skillbold]Shield[/skillbold] it spends.",
+       "stats": [
+        "Shield Returned: [skillbold]25%[/skillbold]",
+        "Bonus Damage: [skillbold]unchanged[/skillbold]"
+       ],
+       "group": "action",
+       "icon": "skillIconWJ_AcrCalledShot.png"
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "unlock": 20,
+     "items": [
+      {
+       "layout": "Left",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_StandFast",
+       "name": "Stand Fast",
+       "desc": "While Wainwright's [skillbold]Shield[/skillbold] is above 50%, he gains increased [skillbold]Gun Damage[/skillbold].",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +5% per rank"
+       ],
+       "icon": "skillIconWJ_AcrStandFast.png"
+      },
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 5,
+       "type": "skill",
+       "id": "GG_LastRitesP",
+       "name": "Old Oath",
+       "desc": "[skillbold]Kill Skill[/skillbold]. Wainwright gains increased [skillbold]Gun Damage[/skillbold]. After killing an enemy, he gains increased [skillbold]Shield Recharge Rate[/skillbold] for a few seconds.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +1% per rank"
+       ],
+       "icon": "skillIconWJ_AcrLastRitesP.png"
+      },
+      {
+       "layout": "Right",
+       "display": "Passive",
+       "max": 3,
+       "type": "skill",
+       "id": "GG_ReturnToSender",
+       "name": "Return to Sender",
+       "desc": "After Wainwright's [skillbold]Shield[/skillbold] absorbs damage, his next gun hit deals increased damage.",
+       "stats": [
+        "[skillbold]Damage:[/skillbold] +6.67% per rank",
+        "[skillbold]Cooldown:[/skillbold] 3 seconds"
+       ],
+       "icon": "skillIconWJ_AcrReturnToSender.png"
+      }
+     ],
+     "wings": []
+    },
+    {
+     "index": 6,
+     "unlock": 25,
+     "items": [
+      {
+       "layout": "Center",
+       "display": "Passive",
+       "max": 1,
+       "type": "skill",
+       "id": "GG_TheOldGuard",
+       "name": "The Old Guard",
+       "desc": "While Wainwright's [skillbold]Shield[/skillbold] is depleted, he gains increased [skillbold]Gun Damage[/skillbold], [skillbold]Fire Rate[/skillbold] and [skillbold]Damage Reduction[/skillbold]. The bonuses last 3 seconds after his Shield starts recharging.",
+       "stats": [
+        "[skillbold]Gun Damage:[/skillbold] +25%",
+        "[skillbold]Fire Rate:[/skillbold] +15%",
+        "[skillbold]Damage Reduction:[/skillbold] +20%"
+       ],
+       "icon": "skillIconWJ_AcrTheOldGuard.png"
+      }
+     ],
+     "wings": [
+      {
+       "layout": "RightWing",
+       "display": "ClassAbility",
+       "max": 0,
+       "type": "augment",
+       "name": "Tempered Steel",
+       "desc": "Each active [skillbold]Bloodline[/skillbold] tier grants [skillbold]Shield Capacity[/skillbold] and [skillbold]Shield Recharge Rate[/skillbold]. When his tier changes, his Shield starts recharging at once.",
+       "stats": [
+        "Per tier: [skillbold]+5%[/skillbold] Capacity, [skillbold]+10%[/skillbold] Recharge",
+        "Tier 5: [skillbold]+37.5% / +75%[/skillbold]"
+       ],
+       "group": "feat",
+       "icon": "skillIconWJ_AcrIronBlood.png"
+      }
+     ]
+    }
+   ],
+   "code": "OLD",
+   "c": "151 221 255"
+  }
+ ],
+ "featType": "Class feat",
+ "featNote": "One class feat at a time, swappable whenever. Each one changes how Bloodline pays out.",
+ "topWingLabel": "Augments"
+}

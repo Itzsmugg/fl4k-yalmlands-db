@@ -70,7 +70,7 @@
   "id": "packbond",
   "name": "P4ck B0nd",
   "flavor": "Blood is thicker than anything.",
-  "desc": "[skill]Critical Hits[/skill] from FL4K or his pet give both of them a stack of [skill]increased damage[/skill].",
+  "desc": "[skill]Critical Hits[/skill] from FL4K or their pet give both of them a stack of [skill]increased damage[/skill].",
   "stats": [
    "Damage per stack: +3%",
    "Maximum Stacks: 10",

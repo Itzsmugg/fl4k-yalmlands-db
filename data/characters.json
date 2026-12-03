@@ -1,51 +1,79 @@
 [
  {
-  "id": "amara",
-  "name": "Amara",
-  "title": "The Siren",
-  "game": "Borderlands 3",
-  "built": false
+  "id": "wainwright",
+  "name": "Wainwright Jakobs",
+  "short": "Wainwright",
+  "title": "The Cursed One",
+  "game": "Yalmlands custom",
+  "built": true,
+  "info": "Heir to the Jakobs name, a sharpshooter who bargains with the horrors beneath the Eridian ruins. His Health sets his Bloodline tier: the lower it falls, the stronger his four trees hit.",
+  "trees": 4,
+  "entries": 91
  },
  {
   "id": "fl4k",
   "name": "FL4K",
+  "short": "FL4K",
   "title": "The Beastmaster",
   "game": "Borderlands 3",
-  "built": true
+  "built": true,
+  "info": "A robot hunter who fights beside their pets. The Yalmlands rework rebuilds all four trees, adds a fourth action skill, Den Claim, and a class feat slot.",
+  "trees": 4,
+  "entries": 116
+ },
+ {
+  "id": "amara",
+  "name": "Amara",
+  "short": "Amara",
+  "title": "The Siren",
+  "game": "Borderlands 3",
+  "built": false,
+  "info": "",
+  "trees": 0,
+  "entries": 0
  },
  {
   "id": "moze",
   "name": "Moze",
+  "short": "Moze",
   "title": "The Gunner",
   "game": "Borderlands 3",
-  "built": false
+  "built": false,
+  "info": "",
+  "trees": 0,
+  "entries": 0
  },
  {
   "id": "zane",
   "name": "Zane",
+  "short": "Zane",
   "title": "The Operative",
   "game": "Borderlands 3",
-  "built": false
+  "built": false,
+  "info": "",
+  "trees": 0,
+  "entries": 0
  },
  {
   "id": "jack",
   "name": "Handsome Jack",
-  "title": "The Doppelganger (TPS port)",
+  "short": "Jack",
+  "title": "The Doppelganger",
   "game": "Yalmlands custom",
-  "built": false
+  "built": false,
+  "info": "",
+  "trees": 0,
+  "entries": 0
  },
  {
   "id": "gaige",
   "name": "Gaige",
-  "title": "The Mechromancer (BL2 port)",
+  "short": "Gaige",
+  "title": "The Mechromancer",
   "game": "Yalmlands custom",
-  "built": false
- },
- {
-  "id": "wainwright",
-  "name": "Wainwright Jakobs",
-  "title": "The Cursed One",
-  "game": "Yalmlands custom",
-  "built": false
+  "built": false,
+  "info": "",
+  "trees": 0,
+  "entries": 0
  }
 ]
